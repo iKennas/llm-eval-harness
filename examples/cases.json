@@ -1,0 +1,19 @@
+[
+  {
+    "id": "capital-fr",
+    "prompt": "What is the capital of France? Answer with one word.",
+    "scorer": "contains",
+    "expected": "Paris"
+  },
+  {
+    "id": "json-out",
+    "prompt": "Return a JSON object with keys name and age.",
+    "scorer": "json_valid"
+  },
+  {
+    "id": "yes-no",
+    "prompt": "Is 17 a prime number? Reply yes or no.",
+    "scorer": "regex",
+    "expected": "(?i)^yes"
+  }
+]
